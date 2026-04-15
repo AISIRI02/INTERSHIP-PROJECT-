@@ -1,0 +1,7 @@
+.venv/
+.dist/
+.zencoder/
+.zenflow/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
